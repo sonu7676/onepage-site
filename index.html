@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My One Page Site</title>
+  <meta name="description" content="A clean, responsive one-page website." />
+  <meta property="og:title" content="My One Page Site" />
+  <meta property="og:description" content="A clean, responsive one-page website." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <div class="logo">MySite</div>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Build something brilliant.</h1>
+        <p>A minimal one-page template you can deploy to Vercel in minutes.</p>
+        <a class="btn" href="#contact">Get Started</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>About</h2>
+          <p>This starter is plain HTML, CSS, and JavaScript. No frameworks. Edit the text, change colors, add your logo — then deploy.</p>
+        </div>
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Responsive layout</li>
+            <li>Semantic HTML</li>
+            <li>SEO-ready metas</li>
+            <li>Super fast to deploy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Simple</h3><p>No build step. Just upload.</p></div>
+          <div class="card"><h3>Fast</h3><p>Loads quickly on any device.</p></div>
+          <div class="card"><h3>Flexible</h3><p>Add pages or sections anytime.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! This demo form does not submit.');">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea rows="4" placeholder="Say hello..." required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> MySite. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
